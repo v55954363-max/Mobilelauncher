@@ -566,4 +566,25 @@
     <string name="pref_clean_partfiles_subtitle">Clear partially downloaded game files. %.2f MB of space in use</string>
     <string name="clean_partfiles_wait">Clearing download cache…</string>
     <string name="warn_auth_type_missing">%s is not available, using local account</string>
+
+    <!-- Custom JAR manager prototype -->
+    <string name="custom_mods_menu_title">Визуалы и Читы</string>
+    <string name="custom_mods_screen_title">Визуалы и Читы</string>
+    <string name="custom_mods_screen_description">Установка пользовательских .jar-файлов в папку mods выбранного профиля Minecraft.</string>
+    <string name="custom_mods_placeholder_warning">Ссылки example.com — заглушки. Замени их на прямые ссылки на настоящие .jar-файлы перед установкой.</string>
+    <string name="custom_mods_install">Установить</string>
+    <string name="custom_mods_remove">Удалить</string>
+    <string name="custom_mods_remove_title">Удалить мод?</string>
+    <string name="custom_mods_remove_confirm">Удалить %1$s из папки mods выбранного профиля?</string>
+    <string name="custom_mods_replace_placeholder">Сначала замени ссылку-заглушку на прямую ссылку на .jar.</string>
+    <string name="custom_mods_invalid_url">Некорректная ссылка. Используй прямую HTTP(S)-ссылку.</string>
+    <string name="custom_mods_install_success">JAR-файл установлен в папку mods.</string>
+    <string name="custom_mods_install_failed">Не удалось установить JAR: %1$s</string>
+    <string name="custom_mods_remove_failed">Не удалось удалить файл мода.</string>
+    <string name="custom_mods_remove_success">Файл мода удалён.</string>
+    <string name="custom_mods_meteor_description">Клиентский мод. Проверь совместимость сборки с версией Minecraft и загрузчиком профиля.</string>
+    <string name="custom_mods_freecam_description">Мод свободной камеры. Нужна сборка, совместимая с версией игры и загрузчиком.</string>
+    <string name="custom_mods_xray_description">Мод визуализации блоков. Используй только совместимый с выбранным профилем файл.</string>
+    <string name="custom_mods_fullbright_description">Мод повышения яркости. Проверь версию Minecraft и загрузчик перед установкой.</string>
+
 </resources>
