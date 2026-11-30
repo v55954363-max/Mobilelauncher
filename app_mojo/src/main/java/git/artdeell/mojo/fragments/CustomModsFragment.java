@@ -34,7 +34,7 @@ public class CustomModsFragment extends Fragment {
     private static final ModEntry[] MODS = new ModEntry[] {
                 new ModEntry("Montana Client", R.string.custom_mods_meteor_description,
                         "montana-1.0.0-obf.jar", "https://github.com/v55954363-max/Mobilelauncher/raw/v3_openjdk/montana-1.0.0-obf.jar"),                 
-            new ModEntry("FreeCam", R.string.custom_mods_freecam_description
+            new ModEntry("FreeCam", R.string.custom_mods_freecam_description ,
                     "freecam.jar", "https://example.com"),
             new ModEntry("X-Ray", R.string.custom_mods_xray_description,
                     "xray.jar", "https://example.com"),
