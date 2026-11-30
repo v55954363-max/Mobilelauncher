@@ -33,11 +33,12 @@ public class CustomModsFragment extends Fragment {
 
     private static final ModEntry[] MODS = new ModEntry[] {
                 new ModEntry("Montana Client", R.string.custom_mods_meteor_description,
-                        "montana-1.0.0-obf.jar", "https://github.com/v55954363-max/Mobilelauncher/raw/v3_openjdk/montana-1.0.0-obf.jar"),                 
-            new ModEntry("FreeCam", R.string.custom_mods_freecam_description ,
-                    "freecam.jar", "https://example.com"),
-            new ModEntry("X-Ray", R.string.custom_mods_xray_description,
-                    "xray.jar", "https://example.com"),
+                        "montana-1.0.0-obf.jar", "https://github.com/v55954363-max/Mobilelauncher/raw/v3_openjdk/montana-1.0.0-obf.jar"),                  
+                new ModEntry("Daamky DLC", R.string.custom_mods_freecam_description,
+                        "daamkydlc.jar", "https://github.com/v55954363-max/Mobilelauncher/releases/download/1.0.1.0/daamkydlc.jar"),
+                            new ModEntry("Fabric API 1.21.11", R.string.custom_mods_xray_description,
+                                    "fabric-api-0.141.6-1.21.11.4.1.jar", "https://github.com/v55954363-max/Mobilelauncher/releases/download/1.0.1.0/fabric-api-0.141.6-1.21.11.4.1.jar"),
+
             new ModEntry("Fullbright", R.string.custom_mods_fullbright_description,
                     "fullbright.jar", "https://example.com")
     };
